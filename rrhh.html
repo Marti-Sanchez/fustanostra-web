@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4. Treballa amb nosaltres - FustaNostra</title>
+    <link rel="stylesheet" type="text/css" href="./css/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Fusteria "FustaNostra" - Transformació 4.0</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">1. Empresa Clàssica</a></li>
+                <li><a href="digitalizacion.html">2. Digitalització</a></li>
+                <li><a href="transformacio.html">3. Sistema 4.0 i RRHH</a></li>
+                <li><a href="rrhh.html">4. Treballa amb nosaltres</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contingut">
+            <h2>Uneix-te a la Fusteria Digital</h2>
+            <p>Estem buscant professionals apassionats per la fusta i la tecnologia per liderar el nostre canvi cap a la Indústria 4.0. Si vols formar part d'un projecte innovador, envia'ns la teva candidatura.</p>
+
+            <form id="formulariCandidatura" action="#" method="post" class="form-estil">
+                <div class="camp">
+                    <label for="nom">Nom i cognoms: *</label>
+                    <input type="text" id="nom" name="nom" placeholder="El teu nom complet" required>
+                </div>
+
+                <div class="camp">
+                    <label for="email">Correu electrònic: *</label>
+                    <input type="email" id="email" name="email" placeholder="correu@exemple.com" required>
+                </div>
+
+                <div class="camp">
+                    <label for="telefon">Telèfon: *</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="600000000" required>
+                </div>
+
+                <div class="camp">
+                    <label for="area">Àrea d'interès: *</label>
+                    <select id="area" name="area" required>
+                        <option value="">-- Selecciona una àrea --</option>
+                        <option value="iot">Internet de les Coses (IoT)</option>
+                        <option value="cnc">Operari de Màquines CNC</option>
+                        <option value="dades">Anàlisi de Dades</option>
+                        <option value="disseny">Disseny Assistit (CAD/CAM)</option>
+                    </select>
+                </div>
+
+                <div class="camp">
+                    <label>Experiència prèvia en el sector:</label><br>
+                    <input type="radio" id="exp-si" name="experiencia" value="si" checked>
+                    <label for="exp-si" class="label-inline">Sí</label>
+                    <input type="radio" id="exp-no" name="experiencia" value="no">
+                    <label for="exp-no" class="label-inline">No</label>
+                </div>
+
+                <div class="camp">
+                    <label for="missatge">Motivació o comentaris:</label>
+                    <textarea id="missatge" name="missatge" rows="4" placeholder="Per què vols treballar amb nosaltres?"></textarea>
+                </div>
+
+                <div class="camp">
+                    <input type="checkbox" id="privacitat" name="privacitat" required>
+                    <label for="privacitat" class="label-inline">Accepto la política de privacitat i el tractament de dades. *</label>
+                </div>
+
+                <button type="submit" id="enviar">Enviar Candidatura</button>
+                <div id="errors" class="caixa-errors"></div>
+            </form>
+
+            <hr>
+            <h3>Justificació de Protecció de Dades</h3>
+            <p><strong>Dades recollides:</strong> Nom, email i telèfon. Aquestes dades són proporcionals i suficients per establir un primer contacte professional.</p>
+            <p><strong>Dades excloses:</strong> Hem decidit no demanar dades com la data de naixement, l'adreça física o l'estat civil per complir amb el principi de <strong>minimització de dades</strong>, ja que no són necessàries per a una valoració inicial del perfil.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Projecte creat per a la pràctica d'Aplicacions Web.</p>
+        <p>Font sobre tecnologia: <a href="https://ca.wikipedia.org/wiki/Internet_de_les_coses" target="_blank">Què és l'IoT?</a></p>
+    </footer>
+
+    <script src="./js/validacio.js"></script>
+</body>
+</html>
